@@ -92,4 +92,4 @@ I have exame session from June 5 to June 25 that't why I won't be available duri
 
 ## Post Scriptum
 1. The original pattern was taken from this discussion - https://groups.google.com/d/msg/rubygsoc/HpDd-xVuDIk/RjCqQEW8cR0J
-2. The text in the markdown can be found here - 
+2. The text in the markdown can be found here - https://github.com/davydovanton/sidekiq-history/wiki/GSoC-proposal-for-Ruby-organization-(Sidekiq)
