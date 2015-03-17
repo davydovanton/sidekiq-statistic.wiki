@@ -33,14 +33,13 @@ That's why I believe that this project will be of great benefit to me and Commun
 ### Proposal Detailed Description
 Sidekiq and sidetiq gems are alvays included in projects on my job. The are also projects connected with microfinance and credit where sidekiq workers checks loans and performs calculations. That's why we need accurad and complite informations about everything what's going on with sidekiq workers and jobs. As required gems words found standart sidekiq web ui didn't work well for us it was decided to realise it. I am interested in this project all the more I've seen the same idea in ruby organisation.
 
-At this moment I've created simple app prototype which displays two charts containen information about each worker (passed and failed charts)
-<IMAGE>
-
-Application also has table with every workers which contain following columns
-<IMAGE>
+At this moment I've created simple app prototype which displays two charts containen information about each worker (passed and failed charts).
+Application also has table with every workers which contain following columns:
+![img](https://cloud.githubusercontent.com/assets/1147484/6548107/43312b5a-c5ff-11e4-9e30-5e75a2dcbd6a.jpg)
+![img](https://cloud.githubusercontent.com/assets/1147484/6653660/b3e502bc-caab-11e4-8be6-d839f5a7c79c.jpg)
 
 I've also created worker page where you can see part of log to current worker
-<IMAGE>
+![img](https://cloud.githubusercontent.com/assets/1147484/6493614/df527a92-c2cc-11e4-8b80-31c79c4d5aca.jpg)
 
 Currently I have got a general plan which I'm going to follow:
 
@@ -92,4 +91,4 @@ I have exame session from June 5 to June 25 that't why I won't be available duri
 
 ## Post Scriptum
 1. The original pattern was taken from this discussion - https://groups.google.com/d/msg/rubygsoc/HpDd-xVuDIk/RjCqQEW8cR0J
-2. The text in the markdown can be found here - https://github.com/davydovanton/sidekiq-history/wiki/GSoC-proposal-for-Ruby-organization-(Sidekiq)
+2. The text in the markdown can be found here -
