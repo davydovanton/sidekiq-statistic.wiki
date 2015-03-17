@@ -8,7 +8,7 @@
 * **Source control username:** https://github.com/davydovanton
 * **Twitter:** @anton_davydov ( https://twitter.com/anton_davydov )
 * **Home Page:** http://davydovanton.github.io (only russian)
-* **Blog:** http://davydovanton.github.io ( if necessary - I can start another blog about their experiences on GSoC )
+* **Blog:** http://davydovanton.github.io ( if necessary - I can start another blog about my experiences on GSoC )
 * **In the case of my disappearance to contact my boss. Contact Information:** name: Dmitry, phone: +79263632464, email: dima@dointeractive.ru
 * **Other personal information you think we would find relevant:** I am ruby on rails and js developer, student, in my spare time I am trying to learn something new or writing to opensource (for example this year I created 13 PR to rails with documentation updates https://github.com/rails/rails/pulls?q=is%3Apr+is%3Aclosed+author%3Adavydovanton)
 
