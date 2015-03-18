@@ -1,5 +1,3 @@
-# GSoC proposal for Ruby organization (Sidekiq)
-
 ## Student Information
 * **Name:** Anton Davydov
 * **Email:** antondavydov.o@gmail.com
